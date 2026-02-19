@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+    width: 1000px;
+    max-width: 95%;
+    background: rgba(15, 23, 42, 0.6);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid rgba(255,255,255,0.05);
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.6),
+        inset 0 0 0 1px rgba(255,255,255,0.02);
+}
+
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    /* título dourado */
+    background: linear-gradient(90deg, gold, orange);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+
+header p {
+    opacity: 0.7;
+}
+
+/* SERVIÇOS */
+.servicos {
+    display: flex;
+    flex-wrap: wrap; /* permite que os botões quebrem linha se necessário */
+    gap: 15px; /* espaçamento entre os botões */
+    justify-content: center; /* centraliza os botões horizontalmente */
+    margin-bottom: 25px;
+}
+
+.servicos button {
+    flex: 1 1 200px; /* largura mínima de 200px, cresce se houver espaço */
+    max-width: 250px; /* não fica maior que 250px */
+    padding: 15px;
+    border-radius: 14px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s;
+    text-align: center;
+}
+
+.servicos button:hover {
+    transform: translateY(-3px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(56,189,248,0.2);
+}
+
+
+/* FORM */
+#formulario {
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(2,6,23,0.8);
+    border: 1px solid #1e293b;
+    animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: white;
+    margin-bottom: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 1px #38bdf8;
+}
+
+/* HORÁRIOS */
+#horarios {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#horarios button {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#horarios button:hover {
+    border-color: #38bdf8;
+    transform: scale(1.05);
+}
+
+#horarios button.selecionado {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    border: none;
+    box-shadow: 0 0 15px rgba(34,197,94,0.6);
+}
+
+/* BOTÃO CONFIRMAR */
+.confirmar {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(135deg, #6366f1, #38bdf8);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.confirmar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(99,102,241,0.4);
+}
+
+/* LISTA */
+#listaAgendamentos {
+    margin-top: 20px;
+}
+
+#listaAgendamentos li {
+    list-style: none;
+    padding: 14px;
+    background: #020617;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+    margin-bottom: 10px;
+    transition: 0.2s;
+}
+
+#listaAgendamentos li:hover {
+    border-color: #38bdf8;
+    transform: translateX(5px);
+}
+
+#horarios button {
+    font-weight: 500;
+    color: white;
+}
+
+#horarios button.ocupado {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#horarios button.selecionado {
+    background: linear-gradient(135deg, gold, orange);
+    color: black;
+}
+
+.agenda {
+    margin-top: 30px;
+}
+
+.galeria {
+    margin-top: 40px;
+}
+
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.fotos img {
+    width: 100%;
+    border-radius: 16px;
+    height: 220px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.fotos img:hover {
+    transform: scale(1.05);
+}
+
+button.cancelar {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #ef4444, #b91c1c); /* vermelho moderno */
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button.cancelar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(239,68,68,0.5);
+}
+
+#btnAdmin {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px; /* pequeno emoji */
+    padding: 0;
+    line-height: 1;
+    opacity: 0.7; /* leve transparência */
+    transition: opacity 0.2s;
+    z-index: 10; /* garante que fique acima do container */
+}
+
+#btnAdmin:hover {
+    opacity: 1;
+}
+

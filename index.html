@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Elisa Cabeleireira</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <h1>Elisa Cabeleireira</h1>
+  <p>Agendamento online</p>
+  <!-- Botão admin discreto -->
+  <button id="btnAdmin" title="Admin">🔑</button>
+</header>
+
+<section class="servicos">
+<h2>Serviços</h2>
+
+<button onclick="agendar('Corte de cabelo')">Corte de cabelo</button>
+<button onclick="agendar('Escova')">Escova</button>
+<button onclick="agendar('Coloração')">Coloração</button>
+<button onclick="agendar('Progressiva Orgânica')">Progressiva Orgânica</button>
+
+</section>
+
+<section id="formulario" style="display:none;">
+<h2>Agendar horário</h2>
+
+<input type="text" id="nome" placeholder="Seu nome">
+
+<input type="date" id="data" onchange="mostrarHorarios(); filtrarPorData();">
+
+<div id="horarios"></div>
+
+<button class="confirmar" onclick="confirmar()">
+Confirmar Agendamento
+</button>
+
+</section>
+
+<section class="agenda">
+<h2>Agenda do Dia</h2>
+<ul id="listaAgendamentos"></ul>
+</section>
+
+<section class="galeria">
+<h2>Trabalhos realizados</h2>
+
+<div class="fotos">
+<img src="https://lh3.googleusercontent.com/p/AF1QipPsCLfmQrReA7X7_wLTt3ffohmjWE0Dac8ZX-mK=s680-w680-h510-rw">
+<img src="https://lh3.googleusercontent.com/p/AF1QipMYx1YN2-RZ9tQZcWKimGhrBLeYWJceOLQjIlbK=s680-w680-h510-rw">
+<img src="https://lh3.googleusercontent.com/p/AF1QipPqgnq3jgD0EX6PxU7YvXWkY3G5ZwC7Brx5xj8V=s680-w680-h510-rw">
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
